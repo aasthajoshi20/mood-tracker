@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+p {
+  color: gray;
+}
+
+.mood-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.mood-btn {
+  background: #f1f1f1;
+  border: none;
+  padding: 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  margin: 10px;
+  width: 100px;
+  transition: 0.3s;
+  font-size: 18px;
+}
+
+.mood-btn:hover {
+  transform: scale(1.1);
+  background: #e0e0e0;
+}
+
+.mood-btn span {
+  font-size: 30px;
+}
+
+.result {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 15px;
+  background: #fafafa;
+}
